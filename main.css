@@ -462,6 +462,47 @@
       transform: scale(1.05);
     }
 
+        /* ── CADASTRO ── */
+    .cadastro-section {
+      padding: 7rem 0;
+    }
+
+    .cadastro-card {
+      background: var(--cor-card);
+      border: 1px solid var(--cor-borda);
+      border-radius: 24px;
+      padding: 2.5rem;
+    }
+
+    .cadastro-input {
+      background: #1a1a1a;
+      border: 1px solid var(--cor-borda);
+      color: var(--cor-texto);
+      border-radius: 12px;
+      padding: 0.75rem 1rem;
+      font-family: var(--fonte-corpo);
+      transition: all 0.2s;
+    }
+
+    .cadastro-input:focus {
+      background: #1a1a1a;
+      border-color: var(--cor-acento);
+      color: var(--cor-texto);
+      box-shadow: 0 0 0 3px rgba(232,255,71,0.1);
+    }
+
+    .cadastro-input::placeholder {
+      color: var(--cor-texto-suave);
+    }
+
+    .form-label {
+      color: var(--cor-texto-suave);
+      font-size: 0.85rem;
+      letter-spacing: 0.5px;
+      margin-bottom: 0.4rem;
+    }
+
+
     /* ── FOOTER ── */
     .footer {
       padding: 3rem 0;
